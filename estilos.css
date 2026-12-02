@@ -1,60 +1,8 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: sans-serif;
-}
 
-body {
-    background-color: #1a1a2e;
-    padding: 30px;
-    color: #f0f0f0;
-}
-
-.caja {
-    background-color: #16213e;
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 35px 25px;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-}
-
-h1 {
-    color: #4fc3f7;
-    text-align: center;
-    margin-bottom: 8px;
-}
-
-.edad {
-    color: #b0bec5;
-    text-align: center;
-    margin-bottom: 25px;
-    font-size: 17px;
-}
-
-.texto p {
-    margin-bottom: 16px;
-    line-height: 1.6;
-    font-size: 16px;
-}
-
-.intereses {
-    background-color: #0f3460;
-    border-left: 4px solid #4fc3f7;
-    padding: 15px 18px;
+.nombre {
+    font-size: 65px;
+    color: #00b7ff;
+    letter-spacing: 8px;
     margin: 20px 0;
-    border-radius: 0 10px 10px 0;
-}
-
-.intereses h3 {
-    color: #81d4fa;
-    margin-bottom: 10px;
-}
-
-.final {
-    margin-top: 25px;
-    text-align: center;
-    color: #90a4ae;
-    font-size: 15px;
+    text-shadow: 0 0 20px #008cff;
 }
