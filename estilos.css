@@ -11,28 +11,29 @@ html {
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: #080f1d;
+    background-color: #0a0a0a;
     color: #ffffff;
     min-height: 100vh;
     line-height: 1.7;
 }
 
+
 header {
-    background: #0b1628;
+    background-color: #111111;
     text-align: center;
     padding: 55px 20px;
-    border-bottom: 1px solid #1c3858;
+    border-bottom: 1px solid #333333;
 }
 
 header h1 {
-    color: #38bdf8;
-    font-size: 35px;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 34px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
 }
 
 header p {
-    color: #a9bdd3;
+    color: #aaaaaa;
     font-size: 17px;
 }
 
@@ -40,80 +41,77 @@ header p {
     max-width: 1000px;
     margin: 65px auto;
     padding: 55px;
-    background: #101e32;
-    border: 1px solid #203b5d;
-    border-radius: 18px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+    background-color: #151515;
+    border: 1px solid #333333;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
     text-align: center;
 }
 
 .presentacion h2 {
-    color: #a9bdd3;
+    color: #cccccc;
     font-size: 23px;
     font-weight: 400;
 }
 
 .nombre {
+    color: #ffffff;
     font-size: 65px;
-    color: #38bdf8;
-    letter-spacing: 6px;
-    margin: 15px 0;
-    text-shadow: 0 0 25px #0284c7;
+    letter-spacing: 8px;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #ffffff33;
 }
 
 .subtitulo {
-    color: #94a3b8;
+    color: #999999;
     font-size: 18px;
     margin-bottom: 40px;
 }
 
 .presentacion h3 {
-    color: #38bdf8;
+    color: #ffffff;
     font-size: 23px;
-    margin-top: 40px;
-    margin-bottom: 15px;
     text-align: left;
-    border-left: 4px solid #38bdf8;
+    margin-top: 40px;
+    margin-bottom: 18px;
     padding-left: 15px;
+    border-left: 3px solid #ffffff;
 }
 
-/* PÁRRAFOS */
 .presentacion p {
-    color: #cbd5e1;
+    color: #c5c5c5;
     font-size: 17px;
     line-height: 1.9;
     margin-bottom: 18px;
     text-align: justify;
 }
 
-/* PÁGINAS INTERIORES */
 .contenido {
     max-width: 1000px;
     margin: 60px auto;
     padding: 50px;
-    background: #101e32;
-    border: 1px solid #203b5d;
-    border-radius: 18px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+    background-color: #151515;
+    border: 1px solid #333333;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
 }
 
 .contenido h2 {
-    color: #38bdf8;
+    color: #ffffff;
     font-size: 24px;
-    margin: 25px 0 15px;
-    border-left: 4px solid #38bdf8;
+    margin: 30px 0 15px;
     padding-left: 15px;
+    border-left: 3px solid #ffffff;
 }
 
 .contenido p {
-    color: #cbd5e1;
+    color: #c5c5c5;
     font-size: 17px;
     line-height: 1.9;
     margin-bottom: 20px;
     text-align: justify;
 }
 
-/* BOTONES Y ENLACES */
 .botones {
     display: flex;
     justify-content: center;
@@ -126,38 +124,36 @@ header p {
 .volver {
     display: inline-block;
     padding: 15px 28px;
-    background: #0284c7;
-    color: white;
+    background-color: #ffffff;
+    color: #000000;
     text-decoration: none;
-    border-radius: 9px;
-    font-weight: 600;
-    border: 1px solid #38bdf8;
-    transition: all 0.3s ease;
+    border-radius: 7px;
+    font-weight: bold;
+    border: 1px solid #ffffff;
+    transition: 0.3s;
 }
 
 .botones a:hover,
 .volver:hover {
-    background: #38bdf8;
-    color: #08111f;
+    background-color: #222222;
+    color: #ffffff;
     transform: translateY(-4px);
-    box-shadow: 0 8px 20px #0284c755;
+    box-shadow: 0 8px 20px #ffffff22;
 }
 
-/* PIE DE PÁGINA */
 footer {
-    background: #0b1628;
+    background-color: #111111;
     text-align: center;
     padding: 25px;
-    color: #8298b2;
-    border-top: 1px solid #1c3858;
+    color: #888888;
+    border-top: 1px solid #333333;
     margin-top: 60px;
 }
 
-/* ADAPTACIÓN PARA CELULARES */
 @media (max-width: 768px) {
 
     header h1 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     .presentacion,
@@ -167,8 +163,8 @@ footer {
     }
 
     .nombre {
-        font-size: 43px;
-        letter-spacing: 3px;
+        font-size: 42px;
+        letter-spacing: 4px;
     }
 
     .presentacion p,
@@ -184,3 +180,4 @@ footer {
         text-align: center;
     }
 }
+
